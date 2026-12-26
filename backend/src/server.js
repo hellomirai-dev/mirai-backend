@@ -54,8 +54,11 @@ const phoneSchema = z.object({ phone: z.string().min(10).max(20) });
 const otpSchema = phoneSchema.extend({ otp: z.string().regex(/^\d{6}$/) });
 
 function normalizePhone(value) {
-  const phone = String(value || '').replace(/[^0-9+]/g, '');
-  return phone.startsWith('+') ? phone : `+${phone}`;
+  const source = String(value || '').trim();
+  const digits = source.replace(/\D/g, '');
+  if (source.startsWith('+')) return `+${digits}`;
+  if (digits.length === 10) return `+91${digits}`;
+  return `+${digits}`;
 }
 
 function safeEqual(left, right) {
