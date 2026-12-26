@@ -24,10 +24,8 @@ if (adminPhones.size === 0) {
   throw new Error('ADMIN_PHONES must include at least one E.164 phone number.');
 }
 
-const twilioAccountSid = process.env.TWILIO_ACCOUNT_SID || '';
-const twilioAuthToken = process.env.TWILIO_AUTH_TOKEN || '';
-const twilioFromNumber = process.env.TWILIO_FROM_NUMBER || '';
-const twilioMessagingServiceSid = process.env.TWILIO_MESSAGING_SERVICE_SID || '';
+const msg91AuthKey = process.env.MSG91_AUTH_KEY || '';
+const msg91OtpTemplateId = process.env.MSG91_OTP_TEMPLATE_ID || '';
 const pendingOtps = new Map();
 const activityLogs = [];
 
@@ -99,33 +97,49 @@ function requireAuth(req, res, next) {
   }
 }
 
-async function sendSms(to, body) {
-  const sender = twilioMessagingServiceSid
-    ? { MessagingServiceSid: twilioMessagingServiceSid }
-    : twilioFromNumber
-      ? { From: twilioFromNumber }
-      : null;
-
-  if (!twilioAccountSid || !twilioAuthToken || !sender) {
-    throw new Error('Twilio SMS configuration is incomplete.');
+async function sendMsg91Otp(to) {
+  if (!msg91AuthKey || !msg91OtpTemplateId) {
+    throw new Error('MSG91 OTP configuration is incomplete.');
   }
 
-  const params = new URLSearchParams({ To: to, Body: body, ...sender });
-  const response = await fetch(
-    `https://api.twilio.com/2010-04-01/Accounts/${twilioAccountSid}/Messages.json`,
-    {
-      method: 'POST',
-      headers: {
-        Authorization: `Basic ${Buffer.from(`${twilioAccountSid}:${twilioAuthToken}`).toString('base64')}`,
-        'Content-Type': 'application/x-www-form-urlencoded',
-      },
-      body: params,
+  const params = new URLSearchParams({
+    template_id: msg91OtpTemplateId,
+    mobile: to.replace(/^\+/, ''),
+    otp_length: '6',
+    otp_expiry: '5',
+    realTimeResponse: '1',
+  });
+  const response = await fetch(`https://control.msg91.com/api/v5/otp?${params}`, {
+    method: 'POST',
+    headers: {
+      authkey: msg91AuthKey,
+      'Content-Type': 'application/json',
     },
-  );
-
-  if (!response.ok) {
-    throw new Error(`Twilio SMS request failed with status ${response.status}.`);
+    body: '{}',
+  });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok || result.type !== 'success') {
+    throw new Error(`MSG91 OTP request failed with status ${response.status}.`);
   }
+}
+
+async function verifyMsg91Otp(phone, otp) {
+  if (!msg91AuthKey || !msg91OtpTemplateId) {
+    throw new Error('MSG91 OTP configuration is incomplete.');
+  }
+
+  const params = new URLSearchParams({
+    otp,
+    mobile: phone.replace(/^\+/, ''),
+  });
+  const response = await fetch(`https://control.msg91.com/api/v5/otp/verify?${params}`, {
+    headers: { authkey: msg91AuthKey },
+  });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    throw new Error(`MSG91 OTP verification failed with status ${response.status}.`);
+  }
+  return result.type === 'success';
 }
 
 app.get('/health', (_req, res) => res.json({ ok: true }));
@@ -137,17 +151,12 @@ app.post('/api/v1/auth/request-otp', authLimit, async (req, res) => {
     return res.status(401).json({ error: 'This number is not authorized.' });
   }
 
-  const otp = String(crypto.randomInt(100000, 1000000));
-  const salt = crypto.randomBytes(16).toString('hex');
-  pendingOtps.set(phone, {
-    salt,
-    hash: crypto.scryptSync(otp, salt, 32).toString('hex'),
-    expires: Date.now() + 5 * 60 * 1000,
-    attempts: 0,
-  });
-
   try {
-    await sendSms(phone, `Your Mirai admin verification code is ${otp}. It expires in 5 minutes.`);
+    await sendMsg91Otp(phone);
+    pendingOtps.set(phone, {
+      expires: Date.now() + 5 * 60 * 1000,
+      attempts: 0,
+    });
     return res.json({ ok: true, cooldownSeconds: 30 });
   } catch (error) {
     console.error('Could not send the Mirai admin OTP:', error.message);
@@ -156,7 +165,7 @@ app.post('/api/v1/auth/request-otp', authLimit, async (req, res) => {
   }
 });
 
-app.post('/api/v1/auth/verify-otp', authLimit, (req, res) => {
+app.post('/api/v1/auth/verify-otp', authLimit, async (req, res) => {
   const parsed = otpSchema.safeParse(req.body);
   const phone = normalizePhone(parsed.success ? parsed.data.phone : '');
   const pending = pendingOtps.get(phone);
@@ -171,8 +180,14 @@ app.post('/api/v1/auth/verify-otp', authLimit, (req, res) => {
   }
 
   pending.attempts += 1;
-  const hash = crypto.scryptSync(parsed.data.otp, pending.salt, 32).toString('hex');
-  if (!safeEqual(hash, pending.hash)) {
+  let isValid;
+  try {
+    isValid = await verifyMsg91Otp(phone, parsed.data.otp);
+  } catch (error) {
+    console.error('Could not verify the Mirai admin OTP:', error.message);
+    return res.status(503).json({ error: 'Unable to verify OTP.' });
+  }
+  if (!isValid) {
     return res.status(401).json({ error: 'Invalid or expired OTP.' });
   }
 
