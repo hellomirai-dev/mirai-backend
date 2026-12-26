@@ -1,0 +1,680 @@
+{
+  "siteConfig": {
+    "brand": {
+      "name": "MIRAI",
+      "legalName": "Mirai Creative Agency",
+      "logos": {
+        "white": "/assets/logos/mirai-logo-white.png",
+        "dark": "/assets/logos/mirai-logo.png",
+        "icon": "/assets/logos/mirai-icon.png"
+      },
+      "heroHeadline": "Make noise. Make meaning. Make it Mirai.",
+      "heroSubheadline": "We turn polite businesses into brands people secretly stalk.",
+      "heroSeoStatement": "Branding, digital marketing, and creative firepower — all under one roof.",
+      "footerStatement": "We make brands impossible to scroll past, forget, or ignore."
+    },
+    "siteUrl": "https://mirai.example",
+    "ogImage": "/assets/images/hero-editorial.jpg",
+    "location": {
+      "city": "",
+      "state": "",
+      "country": "India",
+      "address": "",
+      "serviceAreas": []
+    },
+    "contact": {
+      "email": "",
+      "phoneDisplay": "",
+      "whatsapp": {
+        "number": "919059005194",
+        "message": "Hi Mirai! I've got a brand crush and want to discuss a project."
+      },
+      "formEndpoint": ""
+    },
+    "socials": {
+      "instagram": "https://www.instagram.com/mirai_official09/",
+      "linkedin": "",
+      "whatsapp": "https://wa.me/919059005194",
+      "facebook": "https://www.facebook.com/profile.php?id=61597635865328",
+      "behance": "",
+      "youtube": ""
+    },
+    "loader": {
+      "mode": "monogram",
+      "customAsset": "/assets/logos/mirai-icon.png",
+      "customAlt": "Mirai brand mark",
+      "minDurationMs": 3000,
+      "maxDurationMs": 3000,
+      "showOncePerSession": false
+    }
+  },
+  "serviceCategories": [
+    {
+      "id": "digital-marketing",
+      "code": "01",
+      "letter": "A",
+      "title": "Digital Marketing",
+      "headline": "Attention engineered to convert.",
+      "description": "Search visibility, paid acquisition, and retention systems built to bring qualified buyers directly to your brand.",
+      "seoKeywords": [
+        "SEO services",
+        "SEO agency",
+        "Google Ads agency",
+        "Lead generation services",
+        "Content marketing services",
+        "Email marketing services"
+      ],
+      "layoutVariant": "split-wide",
+      "services": [
+        "Search Engine Optimization (SEO)",
+        "Google Ads",
+        "Lead Generation",
+        "Content Marketing",
+        "Email Marketing"
+      ]
+    },
+    {
+      "id": "social-media-marketing",
+      "code": "02",
+      "letter": "B",
+      "title": "Social Media Marketing",
+      "headline": "Feeds people actually stop for.",
+      "description": "Cultural fluency, sharp creative direction, and paid social precision across Instagram and Meta ecosystems.",
+      "seoKeywords": [
+        "Social media marketing agency",
+        "Social media management",
+        "Instagram marketing",
+        "Social media creatives",
+        "Reels and post designing",
+        "Meta Ads agency"
+      ],
+      "layoutVariant": "offset-right",
+      "services": [
+        "Social Media Management",
+        "Social Media Creatives",
+        "Instagram Reels and Posts",
+        "Meta Advertising",
+        "Social Media Campaigns"
+      ]
+    },
+    {
+      "id": "branding",
+      "code": "03",
+      "letter": "C",
+      "title": "Branding",
+      "headline": "Identities with spine and silhouette.",
+      "description": "From foundational brand identity and logo systems to tactile print collateral, packaging, and outdoor presence.",
+      "seoKeywords": [
+        "Logo design agency",
+        "Business card design",
+        "Brand identity design",
+        "Product design",
+        "Brochure design",
+        "Presentation design",
+        "Hoarding design",
+        "Brand content writing"
+      ],
+      "layoutVariant": "editorial-tall",
+      "services": [
+        "Logo Design",
+        "Brand Identity Design",
+        "Business Cards",
+        "Content Writing",
+        "Product Designing",
+        "Brochures and Presentations",
+        "Hoardings and Outdoor Branding"
+      ]
+    },
+    {
+      "id": "creative-advertising",
+      "code": "04",
+      "letter": "D",
+      "title": "Creative Advertising",
+      "headline": "Ideas too sharp to scroll past.",
+      "description": "Concept-driven ad campaigns and next-generation AI-based visual advertising crafted for speed and cultural cut-through.",
+      "seoKeywords": [
+        "Creative advertising agency",
+        "AI advertising agency",
+        "AI-based advertisements",
+        "Digital advertising creatives"
+      ],
+      "layoutVariant": "accent-band",
+      "services": [
+        "Creative Advertisements",
+        "AI-Based Advertisements",
+        "Concept-Based Advertising Campaigns",
+        "Digital Ad Creatives"
+      ]
+    },
+    {
+      "id": "photography-videography",
+      "code": "05",
+      "letter": "E",
+      "title": "Photography & Videography",
+      "headline": "Frame by frame brand gravity.",
+      "description": "Commercial stills, tactile product shoots, brand films, and social-first video production directed in-house.",
+      "seoKeywords": [
+        "Commercial photography",
+        "Product photography",
+        "Brand photography",
+        "Professional videography",
+        "Corporate videography",
+        "Promotional video production"
+      ],
+      "layoutVariant": "split-media",
+      "services": [
+        "Commercial Photography",
+        "Product Photography",
+        "Brand Photography",
+        "Promotional Videos",
+        "Corporate Videography",
+        "Social Media Video Production"
+      ]
+    },
+    {
+      "id": "website-design-development",
+      "code": "06",
+      "letter": "F",
+      "title": "Website Design & Development",
+      "headline": "Digital flagships built to perform.",
+      "description": "Custom web design, fast front-end engineering, reliable hosting, and ongoing site management under one roof.",
+      "seoKeywords": [
+        "Website designing agency",
+        "Website development company",
+        "Website hosting services",
+        "Website maintenance services"
+      ],
+      "layoutVariant": "compact-grid",
+      "services": [
+        "Website Designing",
+        "Website Development",
+        "Website Hosting",
+        "Website Management"
+      ]
+    }
+  ],
+  "clients": [
+    {
+      "id": "band-shakti",
+      "name": "Band Shakti",
+      "logo": "/assets/clients/band-shakti.webp"
+    },
+    {
+      "id": "bandvagon",
+      "name": "Bandvagon",
+      "logo": "/assets/clients/bandvagon.webp"
+    },
+    {
+      "id": "derron",
+      "name": "Derron",
+      "logo": "/assets/clients/derron.webp"
+    },
+    {
+      "id": "furbo",
+      "name": "Furbo",
+      "logo": "/assets/clients/furbo.webp"
+    },
+    {
+      "id": "re",
+      "name": "RE",
+      "logo": "/assets/clients/re.webp"
+    },
+    {
+      "id": "sd",
+      "name": "SD",
+      "logo": "/assets/clients/sd.webp"
+    },
+    {
+      "id": "tejas",
+      "name": "Tejas",
+      "logo": "/assets/clients/tejas.webp"
+    },
+    {
+      "id": "tradex",
+      "name": "Tradex",
+      "logo": "/assets/clients/tradex.webp"
+    },
+    {
+      "id": "wit",
+      "name": "WIT Electric",
+      "logo": "/assets/clients/wit.webp"
+    }
+  ],
+  "collaborationSectors": [
+    "Consumer & D2C Brands",
+    "Hospitality & Culinary",
+    "Architecture & Real Estate",
+    "Technology & SaaS",
+    "Fashion & Lifestyle",
+    "Healthcare & Wellness"
+  ],
+  "placeholderRosterSlots": 12,
+  "projects": [
+    {
+      "id": "graphic-designs",
+      "index": "01",
+      "title": "Graphic Designs",
+      "category": "Graphic Designs",
+      "serviceType": "Graphic Design",
+      "caption": "Distinctive graphic visuals built for brands and campaigns.",
+      "image": "/assets/works/graphic-designs/gd1.webp",
+      "alt": "Graphic design work showcase",
+      "isPlaceholder": true
+    },
+    {
+      "id": "video-edits",
+      "index": "02",
+      "title": "Video Edits",
+      "category": "Video Edits",
+      "serviceType": "Video Editing",
+      "caption": "Sharp, polished edits designed for engagement and storytelling.",
+      "image": "/assets/images/work-production.jpg",
+      "alt": "Video editing showcase",
+      "isPlaceholder": true
+    },
+    {
+      "id": "creative-ads",
+      "index": "03",
+      "title": "Creative Ads",
+      "category": "Creative Ads",
+      "serviceType": "Creative Advertising",
+      "caption": "Concept-led campaigns built to capture attention and convert.",
+      "image": "/assets/images/work-advertising.jpg",
+      "alt": "Conceptual creative advertising showcase",
+      "isPlaceholder": true
+    },
+    {
+      "id": "logo-designs",
+      "index": "04",
+      "title": "Logo Designs",
+      "category": "Logo Designs",
+      "serviceType": "Logo Design",
+      "caption": "Memorable marks and wordmarks crafted for lasting recognition.",
+      "image": "/assets/works/logo-designs/mirai.webp",
+      "alt": "Logo design work showcase",
+      "isPlaceholder": true
+    },
+    {
+      "id": "website-designs",
+      "index": "05",
+      "title": "Website Designs",
+      "category": "Website Designs",
+      "serviceType": "Website Designing & Development",
+      "caption": "Editorial, responsive websites designed for clarity and performance.",
+      "image": "/assets/images/work-digital.jpg",
+      "alt": "Conceptual website design showcase",
+      "isPlaceholder": true
+    },
+    {
+      "id": "videography-photography",
+      "index": "06",
+      "title": "Videography and Photography",
+      "category": "Videography and Photography",
+      "serviceType": "Commercial Production",
+      "caption": "Art-directed video and photography for brands, products, and campaigns.",
+      "image": "/assets/works/photography/1.webp",
+      "alt": "Videography and photography work showcase",
+      "isPlaceholder": true
+    },
+    {
+      "id": "creative-carousels",
+      "index": "07",
+      "title": "Creative Carousels",
+      "category": "Creative Carousels",
+      "serviceType": "Social Media Carousel Design",
+      "caption": "Scroll-stopping carousel stories designed for social engagement.",
+      "image": "/assets/works/carousels/carousel1/1-happy-national-dietetics-day-1080.webp",
+      "alt": "Creative carousel work showcase",
+      "isPlaceholder": true
+    }
+  ],
+  "workGalleryItems": {
+    "graphic-designs": [
+      {
+        "id": "gd-1",
+        "src": "/assets/works/graphic-designs/gd1.webp",
+        "alt": "Graphic design work 1",
+        "layout": "portrait"
+      },
+      {
+        "id": "gd-2",
+        "src": "/assets/works/graphic-designs/gd2.webp",
+        "alt": "Graphic design work 2",
+        "layout": "portrait"
+      },
+      {
+        "id": "gd-3",
+        "src": "/assets/works/graphic-designs/gd3.webp",
+        "alt": "Graphic design work 3",
+        "layout": "square"
+      },
+      {
+        "id": "gd-4",
+        "src": "/assets/works/graphic-designs/gd4.webp",
+        "alt": "Graphic design work 4",
+        "layout": "portrait"
+      },
+      {
+        "id": "gd-5",
+        "src": "/assets/works/graphic-designs/gd5.webp",
+        "alt": "Graphic design work 5",
+        "layout": "wide"
+      },
+      {
+        "id": "gd-6",
+        "src": "/assets/works/graphic-designs/gd6.webp",
+        "alt": "Graphic design work 6",
+        "layout": "square"
+      },
+      {
+        "id": "gd-7",
+        "src": "/assets/works/graphic-designs/gd7.webp",
+        "alt": "Graphic design work 7",
+        "layout": "portrait"
+      },
+      {
+        "id": "gd-8",
+        "src": "/assets/works/graphic-designs/gd8.webp",
+        "alt": "Graphic design work 8",
+        "layout": "portrait"
+      },
+      {
+        "id": "gd-9",
+        "src": "/assets/works/graphic-designs/gd9.webp",
+        "alt": "Graphic design work 9",
+        "layout": "square"
+      },
+      {
+        "id": "gd-10",
+        "src": "/assets/works/graphic-designs/gd10.webp",
+        "alt": "Graphic design work 10",
+        "layout": "wide"
+      },
+      {
+        "id": "gd-11",
+        "src": "/assets/works/graphic-designs/gd11.webp",
+        "alt": "Graphic design work 11",
+        "layout": "portrait"
+      },
+      {
+        "id": "gd-12",
+        "src": "/assets/works/graphic-designs/gd12.webp",
+        "alt": "Graphic design work 12",
+        "layout": "square"
+      },
+      {
+        "id": "gd-13",
+        "src": "/assets/works/graphic-designs/gd13.webp",
+        "alt": "Graphic design work 13",
+        "layout": "portrait"
+      },
+      {
+        "id": "gd-14",
+        "src": "/assets/works/graphic-designs/gd14.webp",
+        "alt": "Graphic design work 14",
+        "layout": "portrait"
+      },
+      {
+        "id": "gd-15",
+        "src": "/assets/works/graphic-designs/gd15.webp",
+        "alt": "Graphic design work 15",
+        "layout": "wide"
+      }
+    ],
+    "video-edits": [
+      {
+        "id": "ve-01",
+        "title": "GEM Event",
+        "type": "video",
+        "thumbnail": "/assets/images/work-production.jpg",
+        "link": "https://www.behance.net/gallery/191874659/GEM-Event-video",
+        "alt": "GEM Event video",
+        "layout": "wide"
+      },
+      {
+        "id": "ve-02",
+        "title": "Tejas After Video",
+        "type": "video",
+        "format": "reel",
+        "thumbnail": "/assets/images/work-production.jpg",
+        "link": "https://www.instagram.com/reel/C2mv7JSxWgW/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+        "alt": "Tejas After Video",
+        "layout": "portrait"
+      },
+      {
+        "id": "ve-03",
+        "title": "Alumni Relations - GITAM",
+        "type": "video",
+        "thumbnail": "/assets/images/work-production.jpg",
+        "link": "https://www.behance.net/gallery/204996711/Alumni-Relations-at-GITAM",
+        "alt": "Alumni Relations at GITAM video",
+        "layout": "wide"
+      },
+      {
+        "id": "ve-04",
+        "title": "Band Shakthi",
+        "type": "video",
+        "thumbnail": "/assets/images/work-production.jpg",
+        "link": "https://www.instagram.com/p/DeO4qb4htxo/",
+        "alt": "Band Shakthi video",
+        "layout": "portrait"
+      },
+      {
+        "id": "ve-05",
+        "title": "Band Shakthi Creative",
+        "type": "video",
+        "thumbnail": "/assets/images/work-production.jpg",
+        "link": "https://www.instagram.com/p/DeA7R0OSokG/",
+        "alt": "Band Shakthi Creative video",
+        "layout": "portrait"
+      },
+      {
+        "id": "ve-06",
+        "title": "Band Shakthi Reel",
+        "type": "video",
+        "format": "reel",
+        "thumbnail": "/assets/images/work-production.jpg",
+        "link": "https://www.instagram.com/p/DcdGpVeTEz2/",
+        "alt": "Band Shakthi Reel",
+        "layout": "wide"
+      }
+    ],
+    "creative-ads": [
+      {
+        "id": "ca-01",
+        "title": "FURBO CHEMICALS × TIGER SHROFF",
+        "type": "video",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2Bzgll670ZA",
+        "link": "https://www.youtube.com/watch?v=2Bzgll670ZA",
+        "alt": "Furbo Chemicals and Tiger Shroff creative ad",
+        "layout": "wide"
+      },
+      {
+        "id": "ca-02",
+        "title": "WIT ELECTRIC × ZOYA AFROZ",
+        "type": "video",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7zLKDgvCRCY",
+        "link": "https://www.youtube.com/watch?v=7zLKDgvCRCY",
+        "alt": "WIT Electric and Zoya Afroz creative ad",
+        "layout": "portrait"
+      },
+      {
+        "id": "ca-03",
+        "title": "FLAIS GRANITO × URVASHI RAUTELA",
+        "type": "video",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mnw0uY6eNUU",
+        "link": "https://www.youtube.com/watch?v=mnw0uY6eNUU",
+        "alt": "Flais Granito creative ad with Urvashi Rautela",
+        "layout": "wide"
+      },
+      {
+        "id": "ca-04",
+        "title": "FLAIS GRANITO × URVASHI RAUTELA",
+        "type": "video",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jpS0cioUiTA",
+        "link": "https://www.youtube.com/watch?v=jpS0cioUiTA",
+        "alt": "Flais Granito creative ad",
+        "layout": "portrait"
+      },
+      {
+        "id": "ca-05",
+        "title": "MOONTOWN MINI THEATER - 01",
+        "type": "video",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DfZbB9LxkSE",
+        "link": "https://www.youtube.com/watch?v=DfZbB9LxkSE",
+        "alt": "Moontown Mini Theater creative ad 01",
+        "layout": "wide"
+      },
+      {
+        "id": "ca-06",
+        "title": "MOONTOWN MINI THEATER - 02",
+        "type": "video",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WW6VkMqkPh0",
+        "link": "https://www.youtube.com/watch?v=WW6VkMqkPh0",
+        "alt": "Moontown Mini Theater creative ad 02",
+        "layout": "portrait"
+      },
+      {
+        "id": "ca-07",
+        "title": "WIT ELECTRIC × ZOYA AFROZ",
+        "type": "video",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NGibpMPIJWg",
+        "link": "https://www.youtube.com/watch?v=NGibpMPIJWg",
+        "alt": "WIT Electric and Zoya Afroz campaign video",
+        "layout": "wide"
+      },
+      {
+        "id": "ca-08",
+        "title": "HARMONY HARI KESH × URVASHI RAUTELA",
+        "type": "video",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RALihWGklm0",
+        "link": "https://www.youtube.com/watch?v=RALihWGklm0",
+        "alt": "Harmony Hari Kesh creative ad",
+        "layout": "portrait"
+      },
+      {
+        "id": "ca-09",
+        "title": "AU- Be Everyone",
+        "type": "video",
+        "thumbnail": "/assets/images/work-advertising.jpg",
+        "link": "https://drive.google.com/file/d/1LZZC8rCQLtMw8gZSGq_8mD2Wyl8KWO16/view",
+        "alt": "AU Be Everyone creative ad",
+        "layout": "wide"
+      }
+    ],
+    "logo-designs": [
+      {
+        "id": "ld-01",
+        "src": "/assets/works/logo-designs/band-shakthi-logo.webp",
+        "alt": "Band Shakthi logo",
+        "layout": "square"
+      },
+      {
+        "id": "ld-02",
+        "src": "/assets/works/logo-designs/hyd-insider.webp",
+        "alt": "Hyd Insider logo",
+        "layout": "portrait"
+      },
+      {
+        "id": "ld-03",
+        "src": "/assets/works/logo-designs/mirai.webp",
+        "alt": "Mirai logo",
+        "layout": "square"
+      },
+      {
+        "id": "ld-04",
+        "src": "/assets/works/logo-designs/tejas-logo-1.webp",
+        "alt": "Tejas logo first version",
+        "layout": "portrait"
+      },
+      {
+        "id": "ld-05",
+        "src": "/assets/works/logo-designs/tejas-logo-2.webp",
+        "alt": "Tejas logo second version",
+        "layout": "square"
+      }
+    ],
+    "website-designs": [],
+    "videography-photography": [
+      {
+        "id": "vp-01",
+        "src": "/assets/works/photography/1.webp",
+        "alt": "Photography work",
+        "layout": "wide"
+      },
+      {
+        "id": "vp-02",
+        "src": "/assets/works/photography/2.webp",
+        "alt": "Photography work",
+        "layout": "portrait"
+      },
+      {
+        "id": "vp-03",
+        "src": "/assets/works/photography/3.webp",
+        "alt": "Photography work",
+        "layout": "square"
+      }
+    ],
+    "creative-carousels": [
+      {
+        "id": "cc-01",
+        "title": "National Dietetics Day",
+        "src": "/assets/works/carousels/carousel1/1-happy-national-dietetics-day-1080.webp",
+        "alt": "National Dietetics Day carousel",
+        "slides": [
+          "/assets/works/carousels/carousel1/1-happy-national-dietetics-day-1080.webp",
+          "/assets/works/carousels/carousel1/6-happy-national-dietetics-day-1080.webp",
+          "/assets/works/carousels/carousel1/11-happy-national-dietetics-day-1080.webp",
+          "/assets/works/carousels/carousel1/16-happy-national-dietetics-day-1080.webp",
+          "/assets/works/carousels/carousel1/21-happy-national-dietetics-day-1080.webp",
+          "/assets/works/carousels/carousel1/26-happy-national-dietetics-day-1080.webp"
+        ]
+      },
+      {
+        "id": "cc-02",
+        "title": "Creative Carousel 02",
+        "src": "/assets/works/carousels/carousel2/83880f191646439.65cf00794315f.webp",
+        "alt": "Creative carousel 02",
+        "slides": [
+          "/assets/works/carousels/carousel2/83880f191646439.65cf00794315f.webp",
+          "/assets/works/carousels/carousel2/83880f191646439.65cf00794315f2.webp",
+          "/assets/works/carousels/carousel2/83880f191646439.65cf00794315f3.webp",
+          "/assets/works/carousels/carousel2/83880f191646439.65cf00794315f4.webp",
+          "/assets/works/carousels/carousel2/83880f191646439.65cf00794315f5.webp",
+          "/assets/works/carousels/carousel2/83880f191646439.65cf00794315f6.webp",
+          "/assets/works/carousels/carousel2/573459191646439.65cf007945edf5.webp"
+        ]
+      },
+      {
+        "id": "cc-03",
+        "title": "Creative Carousel 03",
+        "src": "/assets/works/carousels/carousel3/1front.webp",
+        "alt": "Creative carousel 03",
+        "slides": [
+          "/assets/works/carousels/carousel3/1front.webp",
+          "/assets/works/carousels/carousel3/18.webp",
+          "/assets/works/carousels/carousel3/19.webp",
+          "/assets/works/carousels/carousel3/20.webp",
+          "/assets/works/carousels/carousel3/21.webp",
+          "/assets/works/carousels/carousel3/22.webp",
+          "/assets/works/carousels/carousel3/23.webp",
+          "/assets/works/carousels/carousel3/24.webp"
+        ]
+      },
+      {
+        "id": "cc-04",
+        "title": "Creative Carousel 04",
+        "src": "/assets/works/carousels/carousel4/1.webp",
+        "alt": "Creative carousel 04",
+        "slides": [
+          "/assets/works/carousels/carousel4/1.webp",
+          "/assets/works/carousels/carousel4/2.webp",
+          "/assets/works/carousels/carousel4/3.webp",
+          "/assets/works/carousels/carousel4/4.webp",
+          "/assets/works/carousels/carousel4/5.webp",
+          "/assets/works/carousels/carousel4/6.webp"
+        ]
+      }
+    ]
+  }
+}

@@ -9,6 +9,7 @@
 # Dependencies and generated output
 **/node_modules/
 **/dist/
+backend/data/
 coverage/
 
 # Local logs and editor files
